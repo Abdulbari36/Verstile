@@ -1,0 +1,9 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="36" fill="#0f172a"/>
+  <rect x="120" y="90" width="560" height="420" rx="28" fill="#1e293b"/>
+  <path d="M310 190 C310 160 330 140 360 140 H440 C470 140 490 160 490 190 L470 230 L455 440 H345 L330 230 Z" fill="#f59e0b"/>
+  <path d="M330 240 L365 200 L400 240 L435 200 L470 240" stroke="#fff7ed" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M360 140 L340 90 H460 L440 140" fill="#fb923c"/>
+  <path d="M345 440 H455" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"/>
+  <text x="400" y="510" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" fill="#f8fafc">LUNA DRESS</text>
+</svg>

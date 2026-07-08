@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p1",
+    "name": "Aero Jacket",
+    "category": "Men",
+    "price": 129,
+    "rating": 4.8,
+    "description": "Lightweight weather-ready jacket built for daily movement.",
+    "image": "/images/jacket.svg"
+  },
+  {
+    "id": "p2",
+    "name": "Luna Knit Set",
+    "category": "Women",
+    "price": 98,
+    "rating": 4.6,
+    "description": "Soft knit essentials with elevated comfort and structure.",
+    "image": "/images/dress.svg"
+  },
+  {
+    "id": "p3",
+    "name": "Orbit Tote",
+    "category": "Accessories",
+    "price": 74,
+    "rating": 4.7,
+    "description": "Minimal tote crafted for commute, travel and everyday versatility.",
+    "image": "/images/bag.svg"
+  },
+  {
+    "id": "p4",
+    "name": "Studio Sneakers",
+    "category": "Men",
+    "price": 112,
+    "rating": 4.9,
+    "description": "Clean profile sneakers with cushioned support for all-day wear.",
+    "image": "/images/sneaker.svg"
+  }
+]

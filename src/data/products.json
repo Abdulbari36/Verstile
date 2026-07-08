@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "VERSTILE Oversized Hoodie",
+    "category": "Men",
+    "price": 3499,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Black", "Grey"],
+    "image": "/images/jacket.svg",
+    "images": ["/images/jacket.svg", "/images/dress.svg"],
+    "description": "Premium heavyweight cotton oversized hoodie with minimal VERSTILE branding."
+  },
+  {
+    "id": 2,
+    "name": "VERSTILE Cropped Jacket",
+    "category": "Women",
+    "price": 4299,
+    "sizes": ["S", "M", "L"],
+    "colors": ["Beige", "Black"],
+    "image": "/images/dress.svg",
+    "images": ["/images/dress.svg", "/images/jacket.svg"],
+    "description": "Stylish cropped jacket perfect for layering, made with premium fabric."
+  },
+  {
+    "id": 3,
+    "name": "VERSTILE Graphic T-Shirt",
+    "category": "Men",
+    "price": 1899,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Black"],
+    "image": "/images/sneaker.svg",
+    "images": ["/images/sneaker.svg", "/images/bag.svg"],
+    "description": "100% cotton graphic tee with bold VERSTILE print."
+  },
+  {
+    "id": 4,
+    "name": "VERSTILE Wide Leg Pants",
+    "category": "Women",
+    "price": 2999,
+    "sizes": ["S", "M", "L"],
+    "colors": ["Black", "Beige"],
+    "image": "/images/bag.svg",
+    "images": ["/images/bag.svg", "/images/jacket.svg"],
+    "description": "Comfortable wide-leg pants with an elevated, modern silhouette."
+  },
+  {
+    "id": 5,
+    "name": "VERSTILE Denim Jacket",
+    "category": "Men",
+    "price": 4999,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Blue"],
+    "image": "/images/jacket.svg",
+    "images": ["/images/jacket.svg", "/images/sneaker.svg"],
+    "description": "Classic denim jacket with a modern VERSTILE twist."
+  },
+  {
+    "id": 6,
+    "name": "VERSTILE Ribbed Crop Top",
+    "category": "Women",
+    "price": 1599,
+    "sizes": ["S", "M", "L"],
+    "colors": ["White", "Black", "Pink"],
+    "image": "/images/dress.svg",
+    "images": ["/images/dress.svg", "/images/bag.svg"],
+    "description": "Soft ribbed fabric crop top, perfect for everyday wear."
+  }
+]
